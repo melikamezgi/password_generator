@@ -1,5 +1,4 @@
 # password_generator
-# Password Generator
 
 A simple Python program that generates random passwords based on the user's preferred length and complexity.
 
